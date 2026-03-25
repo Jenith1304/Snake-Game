@@ -17,7 +17,8 @@
   .container {
     text-align: center;
     /* overflow: hidden; */
-    width: 40%;
+    max-width: min(1000px,80vw);
+    width: 100%;
 }
 
 /* Score */
